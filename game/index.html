@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Star Salvage — arcade</title>
+<link rel="icon" href="data:,">
+<style>
+  html,body{margin:0;padding:0;background:#05070f;color:#dfe7ff;font-family:system-ui,Segoe UI,Roboto,sans-serif}
+  #wrap{display:flex;flex-direction:column;align-items:center;gap:8px;padding:12px}
+  canvas{background:#070b1a;border:1px solid #24305e;border-radius:8px;max-width:96vw;height:auto}
+  #hint{font-size:13px;color:#8fa3d9;text-align:center}
+  kbd{background:#16204a;border:1px solid #2c3c7d;border-radius:4px;padding:0 5px}
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="600"></canvas>
+  <div id="hint">WASD / arrows move &middot; mouse aims &middot; click or <kbd>Space</kbd> fire &middot; <kbd>Shift</kbd> boost &middot; <kbd>P</kbd> pause &middot; <kbd>M</kbd> mute</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
